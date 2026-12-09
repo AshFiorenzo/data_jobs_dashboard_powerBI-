@@ -80,7 +80,7 @@ The dashboard consists of 3 pages, each designed to explore the data job market 
 - The data set contains data job postings scraped from Google in 2024. 
 - A CSV file with the data for the job postings, companies, skills, dates, and employment information in one single table. 
 
-**Data Source:** [Data Files for Data Jobs](./Data Source/job_postings_flat.csv.zip) 
+**Data Source:** [Data Files for Data Jobs](./Data%20Source/job_postings_flat.csv.zip) 
 
 ### Step 2: Data Import
 - Connected and imported the CSV file into Power BI Desktop and loaded the datasets into Power Query Editor for preparation.
